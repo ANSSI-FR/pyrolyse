@@ -7,6 +7,15 @@ Currently, PYROLYSE generates exhaustive overlap test cases for up to 3 overlapp
 Check our paper for more details on the PYROLYSE pipeline and results [https://arxiv.org/pdf/2508.00735](https://arxiv.org/pdf/2508.00735). 
 The obtained stack policies can be found at [https://nextcloud.centralesupelec.fr/s/jQYZsBnjnkCpbLo](https://nextcloud.centralesupelec.fr/s/jQYZsBnjnkCpbLo).
 
+# French Cybersecurity Agency (ANSSI)
+
+[![badge_repo](https://img.shields.io/badge/ANSSI--FR-pyrolyse-white)](https://github.com/ANSSI-FR/pyrolyse)
+[![category_badge_doctrinal](https://img.shields.io/badge/category-doctrinal-%23e9c7e7)](https://anssi-fr.github.io/README.en.html#project-categories)
+[![badge_ouverture_C](https://img.shields.io/badge/code.gouv.fr-publié-orange)](https://documentation.ouvert.numerique.gouv.fr/les-parcours-de-documentation/ouvrir-un-projet-num%C3%A9rique/#niveau-ouverture)
+
+*This projet is managed by [ANSSI](https://cyber.gouv.fr/). To find out more, you can visit the [page](https://cyber.gouv.fr/enjeux-technologiques/open-source/) (in French) dedicated to ANSSI’s open-source strategy. You can also click on the badges above to learn more about their meaning.*
+
+
 # Installation
 
 Note: these commands are specific to the Fedora distribution, please change them if you use another OS.
